@@ -24,19 +24,19 @@ Website: [mallorcatransfer.taxi](https://mallorcatransfer.taxi/) · [Español](h
 
 ## Most booked routes from Palma Airport
 
-Distances and drive times by road. Prices are the starting price per vehicle for 1 to 4 passengers, as of November 2026; larger groups pay a little more. The exact price for your address and group is shown before you book.
+Distances and drive times by road. Prices are the starting price per vehicle for 1 passenger, as of November 2026; each extra passenger adds about €2. The exact price for your address and group is shown before you book.
 
-| Destination | Distance | Drive time | From (1-4 pax) |
+| Destination | Distance | Drive time | From (1 pax) |
 |---|---:|---:|---:|
-| [Palma city](https://mallorcatransfer.taxi/destinations/palma/) | 11 km | 17 min | €68 |
-| [Playa de Palma](https://mallorcatransfer.taxi/destinations/playa-de-palma/) | 8 km | 12 min | €53 |
-| [Alcúdia](https://mallorcatransfer.taxi/destinations/alcudia/) | 61 km | 50 min | €153 |
-| [Playa de Muro](https://mallorcatransfer.taxi/destinations/playa-de-muro/) | 61 km | 55 min | €159 |
-| [Palmanova](https://mallorcatransfer.taxi/destinations/palmanova/) | 27 km | 20 min | €84 |
-| [Cala d'Or](https://mallorcatransfer.taxi/destinations/cala-dor/) | 59 km | 55 min | €161 |
-| [Santa Ponsa](https://mallorcatransfer.taxi/destinations/santa-ponsa/) | 30 km | 30 min | €94 |
-| [Magaluf](https://mallorcatransfer.taxi/destinations/magaluf/) | 29 km | 25 min | €91 |
-| [Port de Sóller](https://mallorcatransfer.taxi/destinations/port-de-soller/) | 36 km | 38 min | €135 |
+| [Palma city](https://mallorcatransfer.taxi/destinations/palma/) | 11 km | 17 min | €70 |
+| [Playa de Palma](https://mallorcatransfer.taxi/destinations/playa-de-palma/) | 8 km | 12 min | €57 |
+| [Alcúdia](https://mallorcatransfer.taxi/destinations/alcudia/) | 61 km | 50 min | €139 |
+| [Playa de Muro](https://mallorcatransfer.taxi/destinations/playa-de-muro/) | 61 km | 55 min | €151 |
+| [Palmanova](https://mallorcatransfer.taxi/destinations/palmanova/) | 27 km | 20 min | €91 |
+| [Cala d'Or](https://mallorcatransfer.taxi/destinations/cala-dor/) | 59 km | 55 min | €151 |
+| [Santa Ponsa](https://mallorcatransfer.taxi/destinations/santa-ponsa/) | 30 km | 30 min | €101 |
+| [Magaluf](https://mallorcatransfer.taxi/destinations/magaluf/) | 29 km | 25 min | €96 |
+| [Port de Sóller](https://mallorcatransfer.taxi/destinations/port-de-soller/) | 36 km | 38 min | €161 |
 
 All 41 routes: [mallorcatransfer.taxi/destinations](https://mallorcatransfer.taxi/destinations/)
 
